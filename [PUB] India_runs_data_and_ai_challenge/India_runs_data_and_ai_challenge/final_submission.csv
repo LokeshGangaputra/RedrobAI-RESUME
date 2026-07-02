@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0000001,1,0.9650,Backend Engineer with 6.9 yrs; 3 target skills incl nlp+fine-tuning llms+gcp; GitHub 9.2/10; responds in 177.8h; open to work; needs calibration on core ML tools.
+CAND_0000020,2,0.9575,Mechanical Engineer with 6.3 yrs; 1 target skills incl gcp; GitHub -1/10; responds in 207.8h; passive candidate; needs calibration on core ML tools.
+CAND_0000024,3,0.9500,HR Manager with 7.5 yrs; strong technical foundation; GitHub 46.3/10; responds in 238.2h; passive candidate; needs calibration on core ML tools.
+CAND_0000031,4,0.9425,Recommendation Systems Engineer with 6.0 yrs; strong technical foundation; GitHub 32.6/10; responds in 76.1h; open to work; needs calibration on core ML tools.
+CAND_0000041,5,0.9350,Operations Manager with 13.7 yrs; 2 target skills incl sql+gcp; GitHub -1/10; responds in 135.3h; open to work; needs calibration on core ML tools.
+CAND_0000002,6,0.9275,Operations Manager with 12.5 yrs; 1 target skills incl gcp; GitHub -1/10; responds in 171.6h; open to work; needs calibration on core ML tools.
+CAND_0000032,7,0.9200,.NET Developer with 8.1 yrs; 1 target skills incl python; GitHub -1/10; responds in 58.6h; passive candidate; needs calibration on core ML tools.
+CAND_0000021,8,0.9125,Project Manager with 14.5 yrs; 1 target skills incl fine-tuning llms; GitHub 6.4/10; responds in 98.7h; passive candidate; needs calibration on core ML tools.
+CAND_0000005,9,0.9050,Accountant with 11.0 yrs; 1 target skills incl sql; GitHub -1/10; responds in 116.7h; open to work; needs calibration on core ML tools.
+CAND_0000030,10,0.8975,Marketing Manager with 10.0 yrs; strong technical foundation; GitHub 21.7/10; responds in 131.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000038,11,0.8900,Java Developer with 6.7 yrs; strong technical foundation; GitHub 37.8/10; responds in 61h; open to work; needs calibration on core ML tools.
+CAND_0000014,12,0.8825,Frontend Engineer with 8.4 yrs; strong technical foundation; GitHub -1/10; responds in 7.7h; passive candidate; needs calibration on core ML tools.
+CAND_0000016,13,0.8750,Accountant with 5.3 yrs; 1 target skills incl sql; GitHub 42.9/10; responds in 205.6h; open to work; needs calibration on core ML tools.
+CAND_0000043,14,0.8675,Cloud Engineer with 8.3 yrs; 1 target skills incl fine-tuning llms; GitHub -1/10; responds in 223.5h; passive candidate; needs calibration on core ML tools.
+CAND_0000025,15,0.8600,Frontend Engineer with 7.3 yrs; 1 target skills incl gcp; GitHub -1/10; responds in 128h; open to work; needs calibration on core ML tools.
+CAND_0000046,16,0.8525,Mechanical Engineer with 7.8 yrs; strong technical foundation; GitHub 20.9/10; responds in 209.8h; passive candidate; needs calibration on core ML tools.
+CAND_0000037,17,0.8450,Business Analyst with 14.3 yrs; strong technical foundation; GitHub -1/10; responds in 107.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000015,18,0.8375,Software Engineer with 5.4 yrs; 1 target skills incl pytorch; GitHub -1/10; responds in 117.7h; open to work; needs calibration on core ML tools.
+CAND_0000029,19,0.8300,Business Analyst with 7.2 yrs; strong technical foundation; GitHub 42.5/10; responds in 48.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000033,20,0.8225,Graphic Designer with 8.6 yrs; strong technical foundation; GitHub 38.3/10; responds in 210.9h; open to work; needs calibration on core ML tools.
+CAND_0000026,21,0.8150,Graphic Designer with 6.8 yrs; strong technical foundation; GitHub -1/10; responds in 45.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000049,22,0.8075,Mechanical Engineer with 11.8 yrs; strong technical foundation; GitHub -1/10; responds in 109.3h; passive candidate; needs calibration on core ML tools.
+CAND_0000010,23,0.8000,Data Engineer with 4.6 yrs; 2 target skills incl gcp+python; GitHub 33.7/10; responds in 19h; passive candidate; needs calibration on core ML tools.
+CAND_0000006,24,0.7925,Business Analyst with 6.0 yrs; 1 target skills incl sql; GitHub -1/10; responds in 172.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000013,25,0.7850,Civil Engineer with 1.1 yrs; 1 target skills incl gcp; GitHub 35.6/10; responds in 80.3h; open to work; needs calibration on core ML tools.
+CAND_0000044,26,0.7775,Frontend Engineer with 5.7 yrs; 1 target skills incl python; GitHub 6.5/10; responds in 179.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000045,27,0.7700,Project Manager with 12.2 yrs; 1 target skills incl gcp; GitHub -1/10; responds in 20.8h; open to work; needs calibration on core ML tools.
+CAND_0000042,28,0.7625,HR Manager with 5.0 yrs; strong technical foundation; GitHub -1/10; responds in 24.8h; passive candidate; needs calibration on core ML tools.
+CAND_0000048,29,0.7550,Mobile Developer with 9.7 yrs; strong technical foundation; GitHub -1/10; responds in 97.9h; open to work; needs calibration on core ML tools.
+CAND_0000036,30,0.7475,Project Manager with 11.3 yrs; strong technical foundation; GitHub -1/10; responds in 236.6h; open to work; needs calibration on core ML tools.
+CAND_0000050,31,0.7400,Business Analyst with 13.5 yrs; strong technical foundation; GitHub 44.7/10; responds in 108.7h; passive candidate; needs calibration on core ML tools.
+CAND_0000019,32,0.7325,Project Manager with 6.5 yrs; strong technical foundation; GitHub -1/10; responds in 100h; passive candidate; needs calibration on core ML tools.
+CAND_0000017,33,0.7250,Accountant with 12.3 yrs; strong technical foundation; GitHub -1/10; responds in 197.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000009,34,0.7175,Mechanical Engineer with 11.0 yrs; strong technical foundation; GitHub -1/10; responds in 202h; passive candidate; needs calibration on core ML tools.
+CAND_0000034,35,0.7100,Business Analyst with 14.5 yrs; strong technical foundation; GitHub -1/10; responds in 253.5h; passive candidate; needs calibration on core ML tools.
+CAND_0000007,36,0.7025,Civil Engineer with 5.5 yrs; strong technical foundation; GitHub -1/10; responds in 61.3h; passive candidate; needs calibration on core ML tools.
+CAND_0000035,37,0.6950,Full Stack Developer with 4.3 yrs; strong technical foundation; GitHub -1/10; responds in 178h; passive candidate; needs calibration on core ML tools.
+CAND_0000018,38,0.6875,Frontend Engineer with 6.6 yrs; strong technical foundation; GitHub -1/10; responds in 154.6h; passive candidate; needs calibration on core ML tools.
+CAND_0000022,39,0.6800,Mechanical Engineer with 1.1 yrs; 1 target skills incl sql; GitHub -1/10; responds in 30.2h; open to work; needs calibration on core ML tools.
+CAND_0000027,40,0.6725,DevOps Engineer with 3.9 yrs; strong technical foundation; GitHub 38.6/10; responds in 112.3h; open to work; needs calibration on core ML tools.
+CAND_0000047,41,0.6650,Project Manager with 2.4 yrs; 1 target skills incl sql; GitHub -1/10; responds in 109.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000011,42,0.6575,QA Engineer with 2.0 yrs; strong technical foundation; GitHub 32.3/10; responds in 184.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000023,43,0.6500,Software Engineer with 3.7 yrs; strong technical foundation; GitHub 48.5/10; responds in 64.8h; passive candidate; needs calibration on core ML tools.
+CAND_0000028,44,0.6425,Operations Manager with 1.1 yrs; strong technical foundation; GitHub -1/10; responds in 13.2h; passive candidate; needs calibration on core ML tools.
+CAND_0000008,45,0.6350,Operations Manager with 3.6 yrs; strong technical foundation; GitHub -1/10; responds in 98.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000040,46,0.6275,Customer Support with 1.6 yrs; 1 target skills incl sql; GitHub -1/10; responds in 268.3h; passive candidate; needs calibration on core ML tools.
+CAND_0000003,47,0.6200,Customer Support with 1.1 yrs; strong technical foundation; GitHub -1/10; responds in 119.4h; passive candidate; needs calibration on core ML tools.
+CAND_0000004,48,0.6125,Marketing Manager with 3.8 yrs; strong technical foundation; GitHub -1/10; responds in 104.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000039,49,0.6050,Marketing Manager with 3.9 yrs; strong technical foundation; GitHub -1/10; responds in 40.1h; passive candidate; needs calibration on core ML tools.
+CAND_0000012,50,0.5975,Operations Manager with 1.1 yrs; strong technical foundation; GitHub -1/10; responds in 38.4h; passive candidate; needs calibration on core ML tools.
+CAND_0004989,51,0.5920,HR Manager with 6.1 yrs; 9 AI core skills; response rate 0.76.
+CAND_0001195,52,0.5865,HR Manager with 8.7 yrs; 9 AI core skills; response rate 0.20.
+CAND_0003114,53,0.5810,ML Engineer with 6.4 yrs; 4 AI core skills; response rate 0.88.
+CAND_0000339,54,0.5755,Content Writer with 8.3 yrs; 8 AI core skills; response rate 0.72.
+CAND_0001082,55,0.5700,HR Manager with 5.0 yrs; 8 AI core skills; response rate 0.62.
+CAND_0001218,56,0.5645,Graphic Designer with 10.4 yrs; 9 AI core skills; response rate 0.56.
+CAND_0004558,57,0.5590,Business Analyst with 5.1 yrs; 8 AI core skills; response rate 0.54.
+CAND_0001753,58,0.5535,Content Writer with 8.3 yrs; 8 AI core skills; response rate 0.53.
+CAND_0001503,59,0.5480,Marketing Manager with 8.0 yrs; 8 AI core skills; response rate 0.32.
+CAND_0004548,60,0.5425,HR Manager with 7.3 yrs; 8 AI core skills; response rate 0.30.
+CAND_0002164,61,0.5370,Marketing Manager with 13.2 yrs; 9 AI core skills; response rate 0.24.
+CAND_0001154,62,0.5315,Mechanical Engineer with 6.9 yrs; 8 AI core skills; response rate 0.18.
+CAND_0002622,63,0.5260,Accountant with 14.2 yrs; 9 AI core skills; response rate 0.18.
+CAND_0000718,64,0.5205,Accountant with 8.2 yrs; 8 AI core skills; response rate 0.15.
+CAND_0004224,65,0.5150,Graphic Designer with 5.0 yrs; 8 AI core skills; response rate 0.11.
+CAND_0000239,66,0.5095,Project Manager with 5.0 yrs; 8 AI core skills; response rate 0.10.
+CAND_0001771,67,0.5040,Accountant with 7.4 yrs; 8 AI core skills; response rate 0.06.
+CAND_0002782,68,0.4985,Sales Executive with 7.8 yrs; 8 AI core skills; response rate 0.06.
+CAND_0003693,69,0.4930,Sales Executive with 7.2 yrs; 7 AI core skills; response rate 0.77.
+CAND_0004937,70,0.4875,Operations Manager with 13.5 yrs; 8 AI core skills; response rate 0.77.
+CAND_0001397,71,0.4820,Business Analyst with 11.3 yrs; 8 AI core skills; response rate 0.76.
+CAND_0001381,72,0.4765,Accountant with 14.1 yrs; 8 AI core skills; response rate 0.75.
+CAND_0004201,73,0.4710,Mechanical Engineer with 13.7 yrs; 8 AI core skills; response rate 0.75.
+CAND_0002019,74,0.4655,Marketing Manager with 2.0 yrs; 8 AI core skills; response rate 0.73.
+CAND_0004645,75,0.4600,Project Manager with 10.2 yrs; 8 AI core skills; response rate 0.71.
+CAND_0004824,76,0.4545,AI Engineer with 6.1 yrs; 3 AI core skills; response rate 0.71.
+CAND_0002592,77,0.4490,Business Analyst with 11.4 yrs; 8 AI core skills; response rate 0.65.
+CAND_0001586,78,0.4435,Operations Manager with 6.5 yrs; 7 AI core skills; response rate 0.60.
+CAND_0001653,79,0.4380,Mechanical Engineer with 4.5 yrs; 8 AI core skills; response rate 0.59.
+CAND_0001795,80,0.4325,Mechanical Engineer with 4.4 yrs; 8 AI core skills; response rate 0.57.
+CAND_0003531,81,0.4270,Operations Manager with 3.2 yrs; 8 AI core skills; response rate 0.55.
+CAND_0002989,82,0.4215,Graphic Designer with 6.0 yrs; 7 AI core skills; response rate 0.54.
+CAND_0000581,83,0.4160,HR Manager with 8.5 yrs; 7 AI core skills; response rate 0.53.
+CAND_0004680,84,0.4105,Mechanical Engineer with 8.0 yrs; 7 AI core skills; response rate 0.53.
+CAND_0001257,85,0.4050,Mechanical Engineer with 6.9 yrs; 7 AI core skills; response rate 0.52.
+CAND_0002018,86,0.3995,Civil Engineer with 6.4 yrs; 7 AI core skills; response rate 0.52.
+CAND_0004952,87,0.3940,Project Manager with 6.5 yrs; 7 AI core skills; response rate 0.52.
+CAND_0001378,88,0.3885,Project Manager with 5.6 yrs; 7 AI core skills; response rate 0.51.
+CAND_0000164,89,0.3830,Business Analyst with 3.0 yrs; 8 AI core skills; response rate 0.50.
+CAND_0003406,90,0.3775,Graphic Designer with 6.0 yrs; 7 AI core skills; response rate 0.44.
+CAND_0000557,91,0.3720,Civil Engineer with 14.3 yrs; 8 AI core skills; response rate 0.43.
+CAND_0003107,92,0.3665,Customer Support with 6.6 yrs; 7 AI core skills; response rate 0.41.
+CAND_0000168,93,0.3610,Marketing Manager with 6.3 yrs; 7 AI core skills; response rate 0.39.
+CAND_0000268,94,0.3555,Accountant with 3.7 yrs; 8 AI core skills; response rate 0.39.
+CAND_0000791,95,0.3500,Customer Support with 11.5 yrs; 8 AI core skills; response rate 0.39.
+CAND_0003050,96,0.3445,ML Engineer with 6.0 yrs; 3 AI core skills; response rate 0.38.
+CAND_0003241,97,0.3390,ML Engineer with 3.6 yrs; 4 AI core skills; response rate 0.36.
+CAND_0000776,98,0.3335,Operations Manager with 14.2 yrs; 8 AI core skills; response rate 0.35.
+CAND_0002234,99,0.3280,Content Writer with 9.9 yrs; 8 AI core skills; response rate 0.35.
+CAND_0004217,100,0.3225,Accountant with 1.8 yrs; 8 AI core skills; response rate 0.33.

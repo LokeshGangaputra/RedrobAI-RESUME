@@ -1,0 +1,6 @@
+{
+  "name": "Redrob Talent DNA",
+  "description": "Enterprise SaaS Platform for Talent DNA Analytics, incorporating interactive authentication, multi-tenant workspace switching, fine-grained RBAC dashboard, Admin logs, advanced analytics, and AI simulation tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
